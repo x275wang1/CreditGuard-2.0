@@ -1,0 +1,5 @@
+scenario,pd_multiplier,lgd,expected_loss
+Baseline,1.0,0.45,641585.4596787373
+Mild,1.25,0.5,891090.9162204685
+Recession,1.75,0.6,1497032.739250387
+Severe,2.5,0.7,2495054.565417311
